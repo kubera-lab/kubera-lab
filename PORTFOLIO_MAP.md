@@ -36,7 +36,7 @@ This is the primary project for technical review.
 | KUBERA TAO LAB | ML evaluation and validation discipline | Active research / evidence dossier |
 | KUBERA Real Estate OS | Product architecture and applied AI vertical | Early verified private core: 3/3 tests on Python 3.11/3.12; wider SaaS bootstrap |
 | KUBERA MCP LAB | Reusable bounded capability servers | Active public engineering track |
-| Tender Intelligence | Procurement qualification and evidence workflows | Tested applied capability: 16 tests on Python 3.11–3.13 |
+| Tender Intelligence | Procurement qualification and evidence workflows | Tested applied capability: 21 tests on Python 3.11–3.13 ([run 42872402933](https://github.com/kubera-lab/kubera-lab/actions/runs/42872402933); see EVIDENCE_MATRIX.md) |
 | Council AI Service Finder | Deterministic resident-language retrieval evaluation | Applied civic-AI evaluation |
 | Kubera Guide / Local Intelligence | Field evidence and geographic knowledge | Active applied research |
 
