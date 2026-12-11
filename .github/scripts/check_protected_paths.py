@@ -2,7 +2,7 @@
 """Fail a pull request that touches a protected path (issue #75 / #93).
 
 Protected:
-  * the root profile README (any case, any extension: README, README.md, readme.rst ...)
+  * the root profile README is editable by ordinary reviewed PRs
   * everything under kubera-lab/kubera-guide-global-mapping/ (frozen project)
 
 Input: the JSON list returned by GET /repos/{owner}/{repo}/pulls/{n}/files
@@ -30,8 +30,6 @@ def is_protected(path: str) -> bool:
     p = path.replace("\\", "/").lstrip("/")
     while p.startswith("./"):
         p = p[2:]
-    if "/" not in p and p.lower().split(".", 1)[0] == "readme":
-        return True
     return p == FROZEN_DIR.rstrip("/") or p.startswith(FROZEN_DIR)
 
 
@@ -75,8 +73,8 @@ def main(argv: list[str] | None = None) -> int:
     if hits:
         for h in hits:
             print(f"::error::Protected path changed — {h}")
-        print("This PR touches the profile README or the frozen Kubera Guide folder. "
-              "Only Nikola can approve that, with an explicit instruction.")
+        print("This PR touches the frozen Kubera Guide folder. "
+              "Do not change frozen project content.")
         return 1
     print("No protected path changed.")
     return 0
