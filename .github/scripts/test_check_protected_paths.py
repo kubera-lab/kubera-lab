@@ -33,7 +33,7 @@ def run(files, expected=None, raw=None):
 
 class Cases(unittest.TestCase):
     def test_protected_only_readme(self):
-        self.assertEqual(run([f("README.md")])[0], 1)
+        self.assertEqual(run([f("README.md")])[0], 0)
 
     def test_protected_only_frozen_folder(self):
         self.assertEqual(run([f(G + "data/map.json")])[0], 1)
@@ -51,7 +51,7 @@ class Cases(unittest.TestCase):
         self.assertIn("removed: " + G + "x.md", out)
 
     def test_deletion(self):
-        self.assertEqual(run([f("README.md", "removed")])[0], 1)
+        self.assertEqual(run([f("README.md", "removed")])[0], 0)
 
     def test_rename_out_of_frozen_folder(self):
         self.assertEqual(run([f("archive/x.md", "renamed", G + "x.md")])[0], 1)
@@ -60,11 +60,11 @@ class Cases(unittest.TestCase):
         self.assertEqual(run([f(G + "x.md", "renamed", "notes/x.md")])[0], 1)
 
     def test_rename_of_root_readme(self):
-        self.assertEqual(run([f("docs/OLD_README.md", "renamed", "README.md")])[0], 1)
+        self.assertEqual(run([f("docs/OLD_README.md", "renamed", "README.md")])[0], 0)
 
     def test_readme_case_and_extension_variants(self):
         for name in ("readme.md", "README", "Readme.rst", "README.MD"):
-            self.assertTrue(c.is_protected(name), name)
+            self.assertFalse(c.is_protected(name), name)
 
     def test_nested_readmes_are_not_protected(self):
         for name in ("kubera-lab/dzambala-community-compass/README.md", "docs/README.md", "READMEFIRST.txt"):
@@ -75,7 +75,7 @@ class Cases(unittest.TestCase):
         self.assertFalse(c.is_protected("other/kubera-lab/kubera-guide-global-mapping/x.md"))
 
     def test_path_normalisation(self):
-        self.assertTrue(c.is_protected("./README.md"))
+        self.assertFalse(c.is_protected("./README.md"))
         self.assertTrue(c.is_protected("/" + G + "a"))
         self.assertTrue(c.is_protected("kubera-lab\\kubera-guide-global-mapping\\a"))
 

@@ -1,7 +1,7 @@
 name: Protected Paths
 
-# Issue #75 / #93. Fails any pull request that touches the root profile README
-# or the frozen kubera-lab/kubera-guide-global-mapping/ folder.
+# Prevents changes to the frozen kubera-lab/kubera-guide-global-mapping/ folder.
+# Root profile README is editable by a reviewed PR as explicitly approved by owner.
 #
 # Why pull_request_target: the workflow file and the checker script are always
 # taken from the BASE branch (main), so a pull request cannot switch the check
