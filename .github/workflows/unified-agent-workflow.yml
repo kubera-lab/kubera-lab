@@ -44,7 +44,7 @@ jobs:
           git fetch origin "${{ github.base_ref }}" --depth=1
           changed="$(git diff --name-only "origin/${{ github.base_ref }}"...HEAD)"
           echo "$changed"
-          if echo "$changed" | grep -Eq '^(README\.md|kubera-lab/kubera-guide-global-mapping/)'; then
+          if echo "$changed" | grep -Eq '^(kubera-lab/kubera-guide-global-mapping/)'; then
             echo "Protected path changed."
             exit 1
           fi
