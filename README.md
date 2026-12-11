@@ -59,15 +59,30 @@ My work focuses on turning real operational problems into clear, testable tools.
 
 ## 🚀 The KUBERA portfolio
 
-These projects represent different directions and stages of development. Their individual pages contain the technical details.
+A curated selection of KUBERA projects built and tested with AI-assisted development. Each entry distinguishes a live demonstration from research and internal work.
+
+### Featured live demos
+
+| Project | Preview | Purpose |
+| :--- | :--- | :--- |
+| **[KUBERA GEO SI](https://kubera-geoai.pages.dev)** · [Source](https://github.com/kubera-lab/kubera-geoai) | <a href="https://kubera-geoai.pages.dev"><img src="https://raw.githubusercontent.com/kubera-lab/kubera-geoai/main/docs/screenshots/01-map.jpg" alt="Map-based property intelligence" width="250"></a> | UK property intelligence, official open-data evidence, EPC and location checks. Mitcham CR4 pilot. |
+| **[KUBERA Claude Academy](https://kubera-claude-academy.pages.dev)** · [Source](https://github.com/kubera-lab/kubera-claude-academy) | <a href="https://kubera-claude-academy.pages.dev"><img src="https://raw.githubusercontent.com/kubera-lab/kubera-claude-academy/main/docs/screenshots/csv-auditor.png" alt="Hands-on data quality learning lab" width="250"></a> | Free interactive AI and data skills courses, practical exercises and automated checks. |
+| **[RIDGE Factory AI](https://ridgefactory.pages.dev)** | **Public demo · Private code** | Business pilot for manufacturing quotations, jobs and production workflows. No customer data or private source is published. |
+
+### Additional projects
 
 | Project | What it does | Stage |
 | :--- | :--- | :--- |
-| **[KUBERA AGENT OS](kubera-lab/agent-os/)** | A reference architecture for coordinating bounded AI workflows with human oversight and verifiable actions | Reference implementation |
-| **[KUBERA GEO SI](https://github.com/kubera-lab/kubera-geoai)** | Evidence-first property intelligence for UK estate agencies · [Live demo ↗](https://kubera-geoai.pages.dev) · [Hugging Face showcase ↗](https://huggingface.co/spaces/Dzambala/kubera-geoai) | Live demo |
-| **[KUBERA TAO LAB](kubera-lab/kubera-tao-lab/)** | Machine-learning research focused on disciplined evaluation, reproducibility and model robustness | Research |
-| **[KUBERA Real Estate OS](kubera-lab/real-estate-os/)** | A wider concept for connected real-estate operations and information workflows | Product concept |
-| **[KUBERA Tender Intelligence](kubera-lab/tender-intelligence/)** | Research and qualification tools for public-procurement opportunities | Reference prototype |
+| **[KUBERA AI Academy](https://github.com/kubera-lab/kubera-ai-academy)** | AI fundamentals, agents, SQL, data quality and GIS learning | Public prototype |
+| **[KUBERA AGENT OS](kubera-lab/agent-os/)** | Bounded AI task coordination, approval controls and evidence | Reference implementation |
+| **KUBERA MCP + Control Center** | Local task queues, model orchestration and read-only management interface | Internal; not publicly accessible |
+| **KUBERA AI Intelligence** | Structured technical research, knowledge retrieval and source logs | Internal; not publicly accessible |
+| **[KUBERA TAO LAB](kubera-lab/kubera-tao-lab/)** | Machine-learning evaluation and reproducibility | Research |
+| **[KUBERA Real Estate OS](kubera-lab/real-estate-os/)** | Connected real-estate operations and information workflows | Product concept |
+| **[KUBERA Tender Intelligence](kubera-lab/tender-intelligence/)** | Public-procurement research and qualification | Reference prototype |
+
+[**Explore the complete project gallery and engineering notes →**](PORTFOLIO_REVIEW.md)
+
 
 <div align="center">
 
