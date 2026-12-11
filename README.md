@@ -64,6 +64,7 @@ These projects represent different directions and stages of development. Their i
 | Project | What it does | Stage |
 | :--- | :--- | :--- |
 | **[KUBERA AGENT OS](kubera-lab/agent-os/)** | A reference architecture for coordinating bounded AI workflows with human oversight and verifiable actions | Reference implementation |
+| **[KUBERA Multi-Agent Workbench](kubera-lab/multi-agent-workbench/)** | Two AI assistants as one engineering team: shared local tools, an unattended task queue with least-privilege permissions, cross-review and a read-only dashboard — human approves every merge | Working prototype |
 | **[KUBERA GEO SI](https://github.com/kubera-lab/kubera-geoai)** | Evidence-first property intelligence for UK estate agencies · [Live demo ↗](https://kubera-geoai.pages.dev) · [Hugging Face showcase ↗](https://huggingface.co/spaces/Dzambala/kubera-geoai) | Live demo |
 | **[KUBERA TAO LAB](kubera-lab/kubera-tao-lab/)** | Machine-learning research focused on disciplined evaluation, reproducibility and model robustness | Research |
 | **[KUBERA Real Estate OS](kubera-lab/real-estate-os/)** | A wider concept for connected real-estate operations and information workflows | Product concept |
