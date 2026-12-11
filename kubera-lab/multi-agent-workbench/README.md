@@ -54,7 +54,7 @@ flowchart LR
 
 | Check | Result |
 |---|---|
-| Automated tests across the three components | 29 + 18 + 12 passing, plus 37 on the research-search module |
+| Automated tests across the three components | 67 passing (tool server 37, queue worker 18, dashboard 12) |
 | End-to-end queue run (task → unattended assistant → result) | exit 0, 0 permission denials, 8 s |
 | Unattended GitHub read with the allow-list, started by the OS scheduler | exit 0, 0 permission denials |
 | Dashboard exposure test | reachable on localhost only; LAN address refused; foreign Host → 421; POST → 405 |

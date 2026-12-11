@@ -12,7 +12,7 @@ KUBERA LAB is the public engineering record behind the KUBERA portfolio. The rul
 | P1 | **KUBERA TAO LAB** | [ML evidence dossier](kubera-tao-lab/) | active private implementation + public evidence |
 | P1 | **KUBERA Real Estate OS** | [product dossier](real-estate-os/) | early verified private core — 3/3 tests; wider product bootstrap |
 | P2 | **Tender Intelligence** | [source + tests](tender-intelligence/) | tested applied capability — 16 tests across Python 3.11–3.13 |
-| P2 | **Multi-Agent Workbench** | [case study: design, safeguards, results](multi-agent-workbench/) | working prototype — GPT + Claude team with unattended least-privilege queue; 96 tests across components |
+| P2 | **Multi-Agent Workbench** | [case study: design, safeguards, results](multi-agent-workbench/) | working prototype — GPT + Claude team with unattended least-privilege queue; 67 tests across components |
 | P2 | **MCP LAB** | [architecture + servers + gateway](mcp-lab/) | tested capability layer |
 | P2 | **Civic / Local Intelligence** | [Community Compass](dzambala-community-compass/) · [Council AI eval](../research/council-ai-service-finder/eval/v0.1/) | tested prototypes/evaluation |
 
