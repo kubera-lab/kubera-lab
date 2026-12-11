@@ -1,8 +1,7 @@
 name: Unified Agent Workflow Check
 
 on:
-  # No paths filter: the frozen-path check must run on EVERY pull request,
-  # including one that changes only README.md or the Kubera Guide folder (issue #75).
+  # No paths filter: frozen mapping check runs on every PR (issue #75).
   pull_request:
   workflow_dispatch:
 
