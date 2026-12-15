@@ -69,15 +69,6 @@ A curated selection of KUBERA projects built and tested with AI-assisted develop
 | **[KUBERA Claude Academy](https://kubera-claude-academy.pages.dev)** · [Source](https://github.com/kubera-lab/kubera-claude-academy) | <a href="https://kubera-claude-academy.pages.dev"><img src="https://raw.githubusercontent.com/kubera-lab/kubera-claude-academy/main/docs/screenshots/csv-auditor.png" alt="Hands-on data quality learning lab" width="250"></a> | Free interactive AI and data skills courses, practical exercises and automated checks. |
 | **[RIDGE Factory AI](https://ridgefactory.pages.dev)** | **Public demo · Private code** | Business pilot for manufacturing quotations, jobs and production workflows. No customer data or private source is published. |
 
-### Verified open-data contributions
-
-**Humanitarian OpenStreetMap Team (HOT) · Serbia — Novi Pazar Sustainable Development**  
-**Task #848 validated · 14 December 2026** (confirmed by HOT email; independent API check pending).
-
-A documented contribution to collaborative OpenStreetMap mapping, with an external validation notification. Relevant to **geospatial data quality, open data and quality-reviewed mapping workflows**.
-
-[**View the evidence-backed case study →**](professional-portfolio/verified-contributions/humanitarian-mapping/hot-serbia-26142-task-848.md) · [HOT project #26142 ↗](https://tasks.hotosm.org/projects/26142)
-
 ### Additional projects
 
 | Project | What it does | Stage |
@@ -89,6 +80,7 @@ A documented contribution to collaborative OpenStreetMap mapping, with an extern
 | **[KUBERA TAO LAB](kubera-lab/kubera-tao-lab/)** | Machine-learning evaluation and reproducibility | Research |
 | **[KUBERA Real Estate OS](kubera-lab/real-estate-os/)** | Connected real-estate operations and information workflows | Product concept |
 | **[KUBERA Tender Intelligence](kubera-lab/tender-intelligence/)** | Public-procurement research and qualification | Reference prototype |
+| **[Humanitarian OpenStreetMap (HOT) — Serbia, Novi Pazar](professional-portfolio/verified-contributions/humanitarian-mapping/hot-serbia-26142-task-848.md)** | Volunteer mapping · geospatial data quality · [HOT project #26142](https://tasks.hotosm.org/projects/26142) | Task #848 validated on 14 December 2026 (HOT email; API check pending) |
 
 [**Explore the complete project gallery and engineering notes →**](PORTFOLIO_REVIEW.md)
 
