@@ -74,7 +74,7 @@ A curated selection of KUBERA projects built and tested with AI-assisted develop
 | Project | What it does | Stage |
 | :--- | :--- | :--- |
 | **[KUBERA AI Academy](https://github.com/kubera-lab/kubera-ai-academy)** | AI fundamentals, agents, SQL, data quality and GIS learning | Public prototype |
-| **[KUBERA AGENT OS](kubera-lab/agent-os/)** | Bounded AI task coordination, approval controls and evidence | Reference implementation |
+| **[KUBERA AGENT OS — Hybrid AI Agent System](professional-portfolio/kubera-hybrid-ai-agent-system.md)** · [Engineering notes](kubera-lab/agent-os/) | Human-led coordination of Claude, ChatGPT, DeepSeek and local Ollama models; task queues, MCP tools, GitHub review and evidence checks | Reference implementation and configured lab workflow; live integration checks pending |
 | **KUBERA MCP + Control Center** | Local task queues, model orchestration and read-only management interface | Internal; not publicly accessible |
 | **KUBERA AI Intelligence** | Structured technical research, knowledge retrieval and source logs | Internal; not publicly accessible |
 | **[KUBERA TAO LAB](kubera-lab/kubera-tao-lab/)** | Machine-learning evaluation and reproducibility | Research |
