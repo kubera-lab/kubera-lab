@@ -1,6 +1,6 @@
 # Validated Humanitarian Mapping Contribution — Serbia (HOT #26142 / Task #848)
 
-**Contributor:** Mykola Shcheglov (Nikola Kubera)  
+**Contributor:**  (Nikola Kubera)  
 **Organisation:** Humanitarian OpenStreetMap Team (HOT)  
 **Project:** Serbia — Novi Pazar Sustainable Development Project  
 **Project ID:** 26142  
