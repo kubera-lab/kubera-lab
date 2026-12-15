@@ -16,6 +16,17 @@
 
 ---
 
+## 🌍 Verified open-data contributions
+
+**Humanitarian OpenStreetMap Team (HOT) · Serbia — Novi Pazar Sustainable Development**  
+**Task #848 validated · 14 December 2026** (confirmed by HOT email; independent API check pending).
+
+A documented contribution to collaborative OpenStreetMap mapping, with an external validation notification. Relevant to **geospatial data quality, open data and quality-reviewed mapping workflows**.
+
+[**View the evidence-backed case study →**](professional-portfolio/verified-contributions/humanitarian-mapping/hot-serbia-26142-task-848.md) · [HOT project #26142 ↗](https://tasks.hotosm.org/projects/26142)
+
+---
+
 ## 👋 About me
 
 I am **Nikola Kubera**, a **Technical Solutions Developer** building practical systems across AI, data, automation and digital products.
