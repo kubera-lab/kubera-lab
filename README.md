@@ -26,7 +26,7 @@ I turn real operational problems into small, tested tools. AI helps me draft cod
 | Project | Result on 28 December 2026 |
 | :--- | :--- |
 | Claude Academy | 110 of 110 unit tests · 286 of 286 browser checks · 9 of 9 sandbox isolation checks |
-| AI Academy | 54 of 54 unit tests |
+| AI Academy | 60 of 60 unit tests · 136 of 136 browser checks · 12 of 12 sandbox isolation checks |
 
 ## How I work
 
