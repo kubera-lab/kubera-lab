@@ -19,7 +19,7 @@ I turn real operational problems into small, tested tools. AI helps me draft cod
 | **[KUBERA Claude Academy](https://github.com/kubera-lab/kubera-claude-academy)** | Free self-paced courses in AI, data, SQL and GIS with automatically checked exercises (EN/RU). | [Live](https://kubera-lab.github.io/kubera-claude-academy/) · open source (MIT) |
 | **[KUBERA AI Academy](https://github.com/kubera-lab/kubera-ai-academy)** | AI courses with labs checked in the browser: SQL and JavaScript with hidden tests. | [Live](https://kubera-ai-academy.pages.dev) · public prototype |
 | **[KUBERA Automations](https://github.com/kubera-lab/kubera-automations)** | Two n8n workflows on public APIs: a postcode flood check and a weekly report of registered sales, with tests and real execution evidence. | Open source (MIT) |
-| **[KUBERA Property Agent](https://github.com/kubera-lab/kubera-property-agent)** | Read-only agent that checks a property record against official open data and shows every step and source. | Prototype · rules mode verified, local AI model run pending · open source (MIT) |
+| **[KUBERA Property Agent](https://github.com/kubera-lab/kubera-property-agent)** | Read-only agent that checks a property record against official open data and shows every step and source. | Prototype · rules mode verified, first real local model run done (qwen2.5:3b) · open source (MIT) |
 | **[Case studies](https://github.com/kubera-lab/kubera-case-studies)** | How the products were built: problem, approach, checks and limits. | Public |
 
 ## Checked results
@@ -28,7 +28,7 @@ I turn real operational problems into small, tested tools. AI helps me draft cod
 | :--- | :--- |
 | Claude Academy | 110 of 110 unit tests · 286 of 286 browser checks · 9 of 9 sandbox isolation checks |
 | AI Academy | 60 of 60 unit tests · 12 of 12 sandbox isolation checks · 136 of 136 browser checks — [verified main CI and production deployment](https://github.com/kubera-lab/kubera-ai-academy/actions/runs/52305439729); malformed-Origin tutor request returned HTTP 400 |
-| Property Agent | 45 of 45 unit tests on Linux (44 and 1 skipped on Windows) · 3 real runs in rules mode, no AI model |
+| Property Agent | 45 of 45 unit tests on Linux (44 and 1 skipped on Windows) · 3 real runs in rules mode Â· 2 real runs with local qwen2.5:3b on 28 Dec (choice run `consistent`, negative run `invalid_input`) |
 
 ## How I work
 
