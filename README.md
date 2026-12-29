@@ -1,6 +1,6 @@
 # Nikola Kubera
 
-**Technical Solutions Developer · London, UK**
+**Data Quality & AI Automation · London, UK**
 AI agents · Data quality · Automation · Geospatial products
 
 **Open to:** Junior AI Automation · AI Solutions · AI Implementation · Data Quality
